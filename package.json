@@ -16,7 +16,7 @@
     },
     "dependencies": {
         "@webgpu/types": "0.1.53",
-        "cables-shared-client": "file:../shared/client/"
+        "cables-shared-client": "file:../cables_shared/client/"
     },
     "devDependencies": {
         "@k88/module-scope-plugin": "1.1.0",

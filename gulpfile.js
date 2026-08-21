@@ -80,7 +80,7 @@ function _watch(done)
     } };
 
     gulp.watch([".git/HEAD"], watchOptions, gulp.series(_core_js, _copy_ui));
-    gulp.watch(["src/core/**/*", "../shared/shared_constants.json", "../shared/client/**/*.js"], watchOptions, gulp.series(_core_js, _copy_ui));
+    gulp.watch(["src/core/**/*", "../cables_shared/shared_constants.json", "../cables_shared/client/**/*.js"], watchOptions, gulp.series(_core_js, _copy_ui));
     gulp.watch("src/corelibs/**/*", watchOptions, gulp.series(_core_libs_clean, _core_libs, _core_libs_copy));
     if (config.watchOps) buildWatcher.notify(["src/ops/**/*.js"], watchOptions, "opchange");
     if (config.watchOps) buildWatcher.notify(["src/ops/**/att_*"], watchOptions, "attachmentchange");
